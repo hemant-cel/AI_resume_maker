@@ -1,2 +1,3 @@
-# AI_resume_maker
-AI Resume Maker using Generative AI
+# Welcome to your Lovable project
+
+TODO: Document your project here
